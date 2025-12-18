@@ -1,0 +1,219 @@
+:root{
+    --main-color: #37517E;
+}
+.text-blue{
+color: var(--main-color);
+}
+.bg-blue{
+    background-color: var(--main-color) !important;
+   
+}
+.text-sm{
+    font-size: 0.8rem !important;
+}
+
+
+
+
+
+.front-section{
+    background-color: var(--main-color);
+}
+.front-section a{
+    color: white !important;
+}
+.dropdown-menu a{
+    color: black !important;
+    
+}
+.animate-image{
+    animation: move 1s linear infinite alternate;
+}
+@keyframes move{
+    from{
+        transform: translatey(-0);
+
+    }to{
+        transform: translatey(-10px);
+    }
+
+}
+
+
+.gray{
+    width: 15%;
+    height: 2px;
+    background-color:lightblue ;
+    margin: auto;
+    position: relative;
+
+}
+.blue{
+    width: 50%;
+    height: 4px;
+    background-color:var(--bs-info);
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.card{
+    transition: all 0.4s;
+}
+.s-card:hover{
+    transform: translateY(-15px);
+}
+.w-card:hover img{
+transform: scale(1.2);
+}
+.w-card img{
+    transition: all 0.3s;
+}
+.w-card{
+    overflow: hidden;
+}
+.w-card:hover .w-content{
+transform: translateY(10px);
+}
+.w-content{
+    transition: all 0.3s;
+}
+.image-container{
+    background: linear-gradient(to right,rgba(55,81,126,0.5),rgba(55,81,126,0.8)),url(https://bootstrapmade.com/content/demo/Arsha/assets/img/bg/bg-8.webp) fixed; ;
+}
+.social-icon{
+    width: 40px;
+    height: 40px;
+    background-color:#f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+}
+.social-icon:hover{
+background-color: #47b2e4 ;
+}
+.my-input{
+    box-shadow: none !important ;
+}
+.b-card:hover img{
+    transform: scale(1.1);
+}
+.b-card img,.b-caed h5{
+    transition: all 0.3s;
+}
+.b-card:hover h5 {
+    transition: all 0.3s;
+}
+.b-card:hover a {
+    transition: all 0.3s !important;
+}
+.bb-card{
+    overflow: hidden;
+}
+.b-card:hover h5{
+    color: var(--bs-info);
+}
+.button:hover{
+    background-color: var(red);
+}
+
+
+
+
+
+
+
+.footer {
+  background-color: #f8f9fa;
+  padding: 40px 0;
+  font-size: 14px;
+  color: #444;
+}
+
+/* Footer top section */
+.footer-top {
+  padding-bottom: 30px;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Site name */
+.footer .sitename {
+  font-size: 24px;
+  font-weight: 700;
+  color: #0d6efd;
+  text-decoration: none;
+}
+
+/* Footer contact text */
+.footer-contact p {
+  margin-bottom: 6px;
+}
+
+/* Footer headings */
+.footer h4 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+/* Footer links */
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links ul li {
+  padding: 6px 0;
+}
+
+.footer-links ul li a {
+  text-decoration: none;
+  color: #555;
+}
+
+.footer-links ul li a:hover {
+  color: #0d6efd;
+}
+
+/* Icons before links */
+.footer-links i {
+  font-size: 12px;
+  margin-right: 6px;
+  color: #0d6efd;
+}
+
+/* Social icons */
+.social-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  background: #e9ecef;
+  border-radius: 50%;
+  margin-right: 8px;
+  color: #333;
+  text-decoration: none;
+}
+
+.social-links a:hover {
+  background: #0d6efd;
+  color: #fff;
+}
+
+/* Copyright */
+.copyright {
+  font-size: 13px;
+  color: #666;
+}
+
+.credits a {
+  text-decoration: none;
+  color: #0d6efd;
+}
+
+
+
+
